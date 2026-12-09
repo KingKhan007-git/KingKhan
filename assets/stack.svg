@@ -132,7 +132,7 @@
     <polygon points="216,252 246,269 216,286 186,269" fill="url(#stack-cube-top)" stroke="#60a5fa" stroke-width="1"/>
     <polygon points="186,269 216,286 216,320 186,303" fill="url(#stack-cube-left)" stroke="#3b82f6" stroke-width="0.9"/>
     <polygon points="246,269 216,286 216,320 246,303" fill="url(#stack-cube-right)" stroke="#247bff" stroke-width="0.9"/>
-    <text x="216" y="297" text-anchor="middle" class="stack-display" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="1">AP</text>
+    <text x="216" y="297" text-anchor="middle" class="stack-display" font-size="25" font-weight="800" fill="#ffffff" letter-spacing="1">FK</text>
   </g>
 
   
