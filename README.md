@@ -11,7 +11,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/stack.svg?v=1" width="100%" alt="Animated technology stack orbits" />
+  <img src="./assets/stack.svg?v=2" width="100%" alt="Fardeen Khan animated technology icon orbits and skill groups" />
 </div>
 
 ### Things I'm building
